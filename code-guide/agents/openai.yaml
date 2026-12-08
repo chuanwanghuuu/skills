@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Guide"
+  short_description: "Explore source through paths, modules, and your own scenarios"
+  default_prompt: "Use $code-guide to explain this repository's architecture, offer execution-path, module, scenario, and custom reading options, and ask whether I want syntax questions and learning notes."
